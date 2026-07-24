@@ -1,0 +1,9 @@
+node_modules
+dist
+data
+.env
+.env-map
+*.log
+.DS_Store
+coverage
+.cursor/plans
