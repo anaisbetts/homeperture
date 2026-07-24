@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules
+dist
+coverage
+data
+
+# Git and tooling
+.git
+.github
+.cursor
+.vscode
+
+# Env and secrets
+.env*
+!.env-map.example
+
+# Misc
+*.md
+!README.md
+.DS_Store
+*.log
